@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./terminal.svg" width="840" alt="Terminal window. Hussein Mrad: automation and AI agent systems at PraxisIQ. Focus: agentic systems, MCP servers, backend services, data jobs, dashboards and integrations. Stack: Python, FastAPI, TypeScript, Next.js, Docker, Terraform, AWS, GitHub Actions.">
+  <img src="./terminal.svg" width="840" alt="Terminal window. Hussein Mrad: AI Solutions Engineer at PraxisIQ. Focus: agentic systems, MCP servers, backend services, data jobs, dashboards and integrations. Stack: Python, FastAPI, TypeScript, Next.js, Docker, Terraform, AWS, GitHub Actions.">
 </p>
 
 ### `$ ls ~/projects`
