@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 416" width="840" height="416" role="img" aria-labelledby="t d">
 <title id="t">Hussein Mrad: terminal profile</title>
-<desc id="d">Hussein Mrad builds automation and AI agent systems at PraxisIQ. Focus: agentic systems, MCP servers, services, data jobs, dashboards and integrations. Stack: Python, FastAPI, TypeScript, Next.js, Docker, Terraform, AWS, GitHub Actions.</desc>
+<desc id="d">Hussein Mrad is an AI Solutions Engineer at PraxisIQ. Focus: agentic systems, MCP servers, services, data jobs, dashboards and integrations. Stack: Python, FastAPI, TypeScript, Next.js, Docker, Terraform, AWS, GitHub Actions.</desc>
 <style>
 text{font:16px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;white-space:pre}
 .b{font-weight:700} .h{font-size:20px}
@@ -15,7 +15,7 @@ text{font:16px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation 
 <text x="420.0" y="26" text-anchor="middle" fill="#9198a1" style="font-size:13px">hussein@github: ~</text>
 <text x="28" y="76" fill="#e6edf3" class="a" style="animation-delay:0.40s"><tspan class="b" fill="#3fb950">hussein@github</tspan><tspan fill="#9198a1">:</tspan><tspan class="b" fill="#58a6ff">~</tspan><tspan fill="#9198a1">$ </tspan><tspan class="a" style="animation-delay:0.65s">w</tspan><tspan class="a" style="animation-delay:0.70s">h</tspan><tspan class="a" style="animation-delay:0.75s">o</tspan><tspan class="a" style="animation-delay:0.80s">a</tspan><tspan class="a" style="animation-delay:0.85s">m</tspan><tspan class="a" style="animation-delay:0.90s">i</tspan></text>
 <text x="28" y="103" fill="#e6edf3" class="a b h" style="animation-delay:1.15s">Hussein Mrad</text>
-<text x="28" y="130" fill="#9198a1" class="a " style="animation-delay:1.27s">Automation and AI agent systems @ PraxisIQ</text>
+<text x="28" y="130" fill="#9198a1" class="a " style="animation-delay:1.27s">AI Solutions Engineer @ PraxisIQ</text>
 <text x="28" y="171" fill="#e6edf3" class="a" style="animation-delay:1.64s"><tspan class="b" fill="#3fb950">hussein@github</tspan><tspan fill="#9198a1">:</tspan><tspan class="b" fill="#58a6ff">~</tspan><tspan fill="#9198a1">$ </tspan><tspan class="a" style="animation-delay:1.89s">c</tspan><tspan class="a" style="animation-delay:1.94s">a</tspan><tspan class="a" style="animation-delay:1.99s">t</tspan><tspan class="a" style="animation-delay:2.04s"> </tspan><tspan class="a" style="animation-delay:2.09s">f</tspan><tspan class="a" style="animation-delay:2.14s">o</tspan><tspan class="a" style="animation-delay:2.19s">c</tspan><tspan class="a" style="animation-delay:2.24s">u</tspan><tspan class="a" style="animation-delay:2.29s">s</tspan><tspan class="a" style="animation-delay:2.34s">.</tspan><tspan class="a" style="animation-delay:2.39s">y</tspan><tspan class="a" style="animation-delay:2.44s">m</tspan><tspan class="a" style="animation-delay:2.49s">l</tspan></text>
 <text x="28" y="198" fill="#39c5cf" class="a " style="animation-delay:2.74s">agents:</text>
 <text x="150" y="198" fill="#e6edf3" class="a " style="animation-delay:2.74s">agentic systems, MCP servers</text>
