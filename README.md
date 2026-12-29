@@ -1,19 +1,14 @@
-# Hussein Mrad
+<p align="center">
+  <img src="./terminal.svg" width="840" alt="Terminal window. Hussein Mrad: automation and AI agent systems at PraxisIQ. Focus: agentic systems, MCP servers, backend services, data jobs, dashboards and integrations. Stack: Python, FastAPI, TypeScript, Next.js, Docker, Terraform, AWS, GitHub Actions.">
+</p>
 
-I build automation and AI agent systems at [PraxisIQ](https://praxisiq.ai).
+### `$ ls ~/projects`
 
-**What I work on**
+| Project | What it is | Built with |
+|---|---|---|
+| [`falcon9-landing-prediction`](https://github.com/Haxuni/IBM-Applied-Data-Science-Capstone) | Predicts SpaceX first-stage landings, from data collection to model comparison (IBM capstone, 2022) | Python, scikit-learn, Plotly Dash |
+| `private/` | Most of my current work: agents, services and data jobs at PraxisIQ | Python, TypeScript, AWS |
 
-- Agentic systems and MCP servers
-- Backend services and scheduled data jobs
-- Internal dashboards and system integrations
+### `$ cat links.txt`
 
-**Tools I use**
-
-Python, FastAPI, TypeScript, Next.js, Docker, Terraform, AWS, GitHub Actions
-
-**Public work**
-
-- [SpaceX Falcon 9 landing prediction](https://github.com/Haxuni/IBM-Applied-Data-Science-Capstone): end-to-end data science project, from data collection to classification models (2022)
-
-Most of my current work is in private repositories.
+**[praxisiq.ai](https://praxisiq.ai)** · **[All repositories](https://github.com/Haxuni?tab=repositories)**
